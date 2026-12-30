@@ -1,10 +1,10 @@
 // ==========================================================
 // ENVÍO DEL FORMULARIO A GOOGLE SHEETS (GOOGLE APPS SCRIPT)
-// Endpoint y método reutilizados del proyecto anterior
+// Endpoint de Google Apps Script conectado a la Google Sheet de Lorena y Julio
 // Columnas configuradas: Asistencia (SI / NO), Nombre, Intolerancias / Alergias
 // ==========================================================
 (function () {
-    var URL_SCRIPT = "https://script.google.com/macros/s/AKfycbz7eK3dPC5bqwQhKrH5q7nbS2nq7RIh6ZDueoMs9d7yZssN-OGiXMl9FEc7KQgoq235uA/exec";
+    var URL_SCRIPT = "https://script.google.com/macros/s/AKfycbwQBMpDglz2JKNAh9n5HMzexvB_BRrSF-cj-aAx9LmIlJd7NOp5V3g8g_PJzIbUIYSK/exec";
 
     var form = document.getElementById('form-rsvp');
     var btnSubmit = document.getElementById('btn-submit-rsvp');
